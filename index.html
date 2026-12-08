@@ -1,23 +1,19 @@
 <!DOCTYPE html>
 <html lang="ru" data-theme="dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="dark light" />
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="robots" content="noindex, nofollow"/>
+  <link rel="icon" href="https://274418.selcdn.ru/cv08300-33250f0d-0664-43fc-9dbf-9d89738d114e/images/62828/f44bc6a9bb0214239dba6cb2fa2c4db7.ico" type="image/x-icon"/>
+  <meta name="color-scheme" content="dark light"/>
   <title>Нейросфера — ИИ-инструменты, контент и маркетинг нового поколения</title>
-  <meta
-    name="description"
-    content="Нейросфера — онлайн-школа по ИИ-инструментам для контента, маркетинга и бизнеса: Chat GPT, Gemini, Nano Banana и Notebook LM."
-  />
-  <link rel="preload" href="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/group-6.png" as="image" fetchpriority="high" />
-  <link rel="preload" href="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/before-ai.png" as="image" />
-  <link rel="preload" href="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/after-ai.png" as="image" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <meta name="description" content="Нейросфера — онлайн-школа по ИИ-инструментам для контента, маркетинга и бизнеса: Chat GPT, Gemini, Nano Banana и Notebook LM."/>
+  <link rel="preload" href="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/group-6.png" as="image" fetchpriority="high"/>
+  <link rel="preload" href="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/before-ai.png" as="image"/>
+  <link rel="preload" href="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/after-ai.png" as="image"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Onest:wght@500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Onest:wght@500;600;700;800&display=swap" rel="stylesheet"/>
   <style>
     :root {
       --bg: #161616;
@@ -1455,213 +1451,6 @@
       }
     }
 
-    .legal-modal {
-      position: fixed;
-      inset: 0;
-      z-index: 2100;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right))
-        max(12px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
-      pointer-events: none;
-    }
-
-    .legal-modal.is-open {
-      pointer-events: auto;
-    }
-
-    .legal-modal__backdrop {
-      position: absolute;
-      inset: 0;
-      background: rgba(6, 4, 4, 0.78);
-      backdrop-filter: blur(0px);
-      -webkit-backdrop-filter: blur(0px);
-      opacity: 0;
-      transition:
-        opacity 0.52s cubic-bezier(0.22, 1, 0.36, 1),
-        backdrop-filter 0.58s cubic-bezier(0.18, 0.85, 0.35, 1),
-        -webkit-backdrop-filter 0.58s cubic-bezier(0.18, 0.85, 0.35, 1);
-    }
-
-    .legal-modal.is-open .legal-modal__backdrop {
-      opacity: 1;
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-    }
-
-    html[data-theme="light"] .legal-modal__backdrop {
-      background: rgba(28, 18, 12, 0.48);
-    }
-
-    .legal-modal__panel {
-      position: relative;
-      z-index: 1;
-      width: min(960px, 100%);
-      max-height: min(92vh, 880px);
-      height: min(92vh, 880px);
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      border-radius: var(--radius-xl);
-      background: linear-gradient(165deg, var(--bg-soft), var(--bg));
-      border: 1px solid var(--line);
-      box-shadow:
-        var(--shadow),
-        0 0 0 1px rgba(254, 92, 53, 0.14);
-      transform: scale(0.94) translateY(26px);
-      opacity: 0;
-      transition:
-        transform 0.55s cubic-bezier(0.2, 0.95, 0.25, 1),
-        opacity 0.5s cubic-bezier(0.2, 0.95, 0.25, 1);
-      transition-delay: 0s;
-    }
-
-    .legal-modal.is-open .legal-modal__panel {
-      transform: scale(1) translateY(0);
-      opacity: 1;
-      transition-delay: 0.22s;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .legal-modal__backdrop {
-        transition-duration: 0.01ms;
-        transition-delay: 0s;
-      }
-
-      .legal-modal__panel {
-        transition-duration: 0.01ms;
-        transition-delay: 0s !important;
-      }
-    }
-
-    .legal-modal__top {
-      flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 12px 14px 12px 16px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .legal-modal__title {
-      margin: 0;
-      flex: 1;
-      min-width: 0;
-      font-size: clamp(1.05rem, 2.8vw, 1.25rem);
-      font-weight: 800;
-      line-height: 1.25;
-      color: var(--text);
-    }
-
-    .legal-modal__close {
-      flex-shrink: 0;
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      border: 1px solid var(--line);
-      background: var(--card);
-      color: var(--text);
-      cursor: pointer;
-      display: grid;
-      place-items: center;
-      font-size: 1.35rem;
-      line-height: 1;
-      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-    }
-
-    .legal-modal__close:hover {
-      background: var(--bg-soft);
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .legal-modal__body {
-      flex: 1 1 auto;
-      min-height: 0;
-      overflow-x: hidden;
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-      overscroll-behavior: contain;
-      padding: 16px 18px 22px;
-      border-radius: 0 0 var(--radius-xl) var(--radius-xl);
-      background: var(--bg);
-    }
-
-    .legal-doc {
-      max-width: 720px;
-      margin: 0 auto;
-    }
-
-    .legal-doc__meta {
-      margin: 0 0 16px;
-      color: var(--muted);
-      font-size: 0.92rem;
-      line-height: 1.45;
-    }
-
-    .legal-doc h2 {
-      margin: 22px 0 10px;
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: var(--accent);
-      line-height: 1.25;
-    }
-
-    .legal-doc h2:first-of-type {
-      margin-top: 0;
-    }
-
-    .legal-doc p,
-    .legal-doc li {
-      margin: 0 0 10px;
-      color: var(--muted);
-      font-size: 0.95rem;
-      line-height: 1.58;
-    }
-
-    .legal-doc ul {
-      margin: 8px 0 12px;
-      padding-left: 1.25em;
-    }
-
-    .legal-doc li {
-      margin-bottom: 6px;
-    }
-
-    .legal-doc strong {
-      color: var(--text);
-      font-weight: 700;
-    }
-
-    @media (max-width: 767px) {
-      .legal-modal {
-        padding: max(14px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right))
-          max(14px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
-      }
-
-      .legal-modal__panel {
-        width: min(100%, calc(100vw - 28px));
-        max-height: min(92dvh, calc(100dvh - 28px));
-        height: min(92dvh, calc(100dvh - 28px));
-      }
-
-      .legal-modal__close {
-        width: 38px;
-        height: 38px;
-        font-size: 1.25rem;
-      }
-
-      .legal-modal__top {
-        padding: 10px 12px 10px 12px;
-      }
-
-      .legal-modal__body {
-        padding: 12px 14px 18px;
-      }
-    }
-
     .ticker-wrap {
       overflow: hidden;
       border-top: 1px solid var(--line);
@@ -2652,6 +2441,91 @@
       margin-top: 18px;
     }
 
+    .cta-form-panel[hidden],
+    .cta-form-success[hidden] {
+      display: none !important;
+    }
+
+    .cta-form-success {
+      margin-top: 18px;
+      padding: 28px 16px 8px;
+      text-align: center;
+    }
+
+    .cta-form-success-inner {
+      max-width: 28ch;
+      margin: 0 auto;
+      outline: none;
+    }
+
+    .cta-form-success-icon {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(145deg, rgba(34, 197, 94, 0.25), rgba(34, 197, 94, 0.08));
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: #4ade80;
+      animation: ctaSuccessPop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+
+    .cta-form-success-icon svg {
+      width: 32px;
+      height: 32px;
+    }
+
+    @keyframes ctaSuccessPop {
+      0% {
+        opacity: 0;
+        transform: scale(0.6);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .cta-form-success-title {
+      margin: 0;
+      font-size: clamp(1.2rem, 2.2vw, 1.45rem);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .cta-form-success-text {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.45;
+    }
+
+    .cta-form-success-btn {
+      margin-top: 20px;
+      width: 100%;
+      max-width: 320px;
+    }
+
+    .cta-form-success:not([hidden]) .cta-form-success-text {
+      animation: ctaSuccessFade 0.4s ease 0.15s both;
+    }
+
+    .cta-form-success:not([hidden]) .cta-form-success-title {
+      animation: ctaSuccessFade 0.35s ease 0.05s both;
+    }
+
+    @keyframes ctaSuccessFade {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
     .cta-input {
       min-height: 56px;
       padding: 0 18px;
@@ -2779,6 +2653,12 @@
 
     .footer-requisites strong {
       color: var(--text);
+    }
+
+    .footer-requisites a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
     }
 
     .footer-legal-links {
@@ -3418,14 +3298,13 @@
     <header class="site-header">
       <div class="topbar">
         <a class="brand" href="#hero" aria-label="Нейросфера">
-          <img class="brand-logo" src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/group-6.png" alt="Нейросфера" fetchpriority="high" decoding="async" />
+          <img class="brand-logo" src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/group-6.png" alt="Нейросфера" fetchpriority="high" decoding="async"/>
         </a>
 
         <nav class="desktop-nav" aria-label="Главная навигация">
           <a href="#about">О курсе</a>
           <a href="#examples">Кейсы</a>
           <a href="#program">Формат</a>
-          <a href="#pricing">Тарифы</a>
           <a href="#reviews">Отзывы</a>
           <a href="#team">Команда</a>
           <a href="#faq">FAQ</a>
@@ -3441,7 +3320,6 @@
         <a href="#about">О курсе</a>
         <a href="#examples">Кейсы</a>
         <a href="#program">Формат</a>
-        <a href="#pricing">Тарифы</a>
         <a href="#reviews">Отзывы</a>
         <a href="#team">Команда</a>
         <a href="#faq">FAQ</a>
@@ -3508,28 +3386,28 @@
 
       <section class="works-marquee reveal" aria-label="Примеры работ учеников">
         <div class="works-track">
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-1.png" alt="Работа ученика 1" decoding="async" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-2.png" alt="Работа ученика 2" decoding="async" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-3.png" alt="Работа ученика 3" decoding="async" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-4.png" alt="Работа ученика 4" decoding="async" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-5.png" alt="Работа ученика 5" decoding="async" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-6.png" alt="Работа ученика 6" decoding="async" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-7.jpg" alt="Работа ученика 7" decoding="async" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-8.png" alt="Работа ученика 8" decoding="async" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-9.png" alt="Работа ученика 9" decoding="async" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-10.png" alt="Работа ученика 10" decoding="async" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-11.png" alt="Работа ученика 11" decoding="async" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-1.png" alt="" decoding="async" loading="lazy" aria-hidden="true" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-2.png" alt="" decoding="async" loading="lazy" aria-hidden="true" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-3.png" alt="" decoding="async" loading="lazy" aria-hidden="true" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-4.png" alt="" decoding="async" loading="lazy" aria-hidden="true" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-5.png" alt="" decoding="async" loading="lazy" aria-hidden="true" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-6.png" alt="" decoding="async" loading="lazy" aria-hidden="true" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-7.jpg" alt="" decoding="async" loading="lazy" aria-hidden="true" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-8.png" alt="" decoding="async" loading="lazy" aria-hidden="true" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-9.png" alt="" decoding="async" loading="lazy" aria-hidden="true" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-10.png" alt="" decoding="async" loading="lazy" aria-hidden="true" /></div>
-          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-11.png" alt="" decoding="async" loading="lazy" aria-hidden="true" /></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-1.png" alt="Работа ученика 1" decoding="async"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-2.png" alt="Работа ученика 2" decoding="async"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-3.png" alt="Работа ученика 3" decoding="async"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-4.png" alt="Работа ученика 4" decoding="async"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-5.png" alt="Работа ученика 5" decoding="async"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-6.png" alt="Работа ученика 6" decoding="async"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-7.jpg" alt="Работа ученика 7" decoding="async"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-8.png" alt="Работа ученика 8" decoding="async"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-9.png" alt="Работа ученика 9" decoding="async"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-10.png" alt="Работа ученика 10" decoding="async"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-11.png" alt="Работа ученика 11" decoding="async"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-1.png" alt="" decoding="async" loading="lazy" aria-hidden="true"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-2.png" alt="" decoding="async" loading="lazy" aria-hidden="true"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-3.png" alt="" decoding="async" loading="lazy" aria-hidden="true"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-4.png" alt="" decoding="async" loading="lazy" aria-hidden="true"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-5.png" alt="" decoding="async" loading="lazy" aria-hidden="true"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-6.png" alt="" decoding="async" loading="lazy" aria-hidden="true"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-7.jpg" alt="" decoding="async" loading="lazy" aria-hidden="true"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-8.png" alt="" decoding="async" loading="lazy" aria-hidden="true"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-9.png" alt="" decoding="async" loading="lazy" aria-hidden="true"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-10.png" alt="" decoding="async" loading="lazy" aria-hidden="true"/></div>
+          <div class="work-shot"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/work-11.png" alt="" decoding="async" loading="lazy" aria-hidden="true"/></div>
         </div>
       </section>
 
@@ -3659,7 +3537,7 @@
               <div class="compare-after" id="compareAfter"></div>
               <button class="compare-handle" id="compareHandle" type="button" aria-label="Сравнить фото до ИИ и после ИИ"></button>
             </div>
-            <input class="compare-range" id="compareRange" type="range" min="0" max="100" step="1" value="58" aria-label="Ползунок сравнения до ИИ и после ИИ" />
+            <input class="compare-range" id="compareRange" type="range" min="0" max="100" step="1" value="58" aria-label="Ползунок сравнения до ИИ и после ИИ"/>
             <p class="section-text" style="margin-top: 10px;">
               Тяните кнопку по линии разделения: так можно сравнить исходное фото и результат после ИИ-обработки в одном кадре.
             </p>
@@ -3787,15 +3665,15 @@
               <div class="widget-box">
                 <div class="range-row">
                   <label for="hoursRange"><span>Часов на задачу сейчас</span><strong id="hoursValue">12 ч</strong></label>
-                  <input type="range" id="hoursRange" min="2" max="40" value="12" />
+                  <input type="range" id="hoursRange" min="2" max="40" value="12"/>
                 </div>
                 <div class="range-row">
                   <label for="projectsRange"><span>Часов на задачу с ИИ</span><strong id="projectsValue">4 ч</strong></label>
-                  <input type="range" id="projectsRange" min="1" max="30" value="4" />
+                  <input type="range" id="projectsRange" min="1" max="30" value="4"/>
                 </div>
                 <div class="range-row">
                   <label for="tasksRange"><span>Таких задач в месяц</span><strong id="tasksValue">12</strong></label>
-                  <input type="range" id="tasksRange" min="1" max="40" value="12" />
+                  <input type="range" id="tasksRange" min="1" max="40" value="12"/>
                 </div>
                 <div class="calc-output">
                   Потенциальный дополнительный доход:
@@ -3859,121 +3737,57 @@
         <div class="team-marquee">
           <div class="team-track">
             <figure class="team-card">
-              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-aleksandra.png" alt="Александра" decoding="async" fetchpriority="low" />
+              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-aleksandra.png" alt="Александра" decoding="async" fetchpriority="low"/>
               <figcaption>Александра</figcaption>
             </figure>
             <figure class="team-card">
-              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-anna.png" alt="Анна" decoding="async" fetchpriority="low" />
+              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-anna.png" alt="Анна" decoding="async" fetchpriority="low"/>
               <figcaption>Анна</figcaption>
             </figure>
             <figure class="team-card">
-              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-alina.png" alt="Алина" decoding="async" fetchpriority="low" />
+              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-alina.png" alt="Алина" decoding="async" fetchpriority="low"/>
               <figcaption>Алина</figcaption>
             </figure>
             <figure class="team-card">
-              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-diana-new.png" alt="Диана" decoding="async" fetchpriority="low" />
+              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-diana-new.png" alt="Диана" decoding="async" fetchpriority="low"/>
               <figcaption>Диана</figcaption>
             </figure>
             <figure class="team-card">
-              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-dmitry-new.png" alt="Дмитрий" decoding="async" fetchpriority="low" />
+              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-dmitry-new.png" alt="Дмитрий" decoding="async" fetchpriority="low"/>
               <figcaption>Дмитрий</figcaption>
             </figure>
             <figure class="team-card">
-              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-radmila-new.png" alt="Радмила" decoding="async" fetchpriority="low" />
+              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-radmila-new.png" alt="Радмила" decoding="async" fetchpriority="low"/>
               <figcaption>Радмила</figcaption>
             </figure>
             <figure class="team-card" aria-hidden="true">
-              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-aleksandra.png" alt="" decoding="async" loading="lazy" fetchpriority="low" />
+              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-aleksandra.png" alt="" decoding="async" loading="lazy" fetchpriority="low"/>
               <figcaption>Александра</figcaption>
             </figure>
             <figure class="team-card" aria-hidden="true">
-              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-anna.png" alt="" decoding="async" loading="lazy" fetchpriority="low" />
+              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-anna.png" alt="" decoding="async" loading="lazy" fetchpriority="low"/>
               <figcaption>Анна</figcaption>
             </figure>
             <figure class="team-card" aria-hidden="true">
-              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-alina.png" alt="" decoding="async" loading="lazy" fetchpriority="low" />
+              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-alina.png" alt="" decoding="async" loading="lazy" fetchpriority="low"/>
               <figcaption>Алина</figcaption>
             </figure>
             <figure class="team-card" aria-hidden="true">
-              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-diana-new.png" alt="" decoding="async" loading="lazy" fetchpriority="low" />
+              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-diana-new.png" alt="" decoding="async" loading="lazy" fetchpriority="low"/>
               <figcaption>Диана</figcaption>
             </figure>
             <figure class="team-card" aria-hidden="true">
-              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-dmitry-new.png" alt="" decoding="async" loading="lazy" fetchpriority="low" />
+              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-dmitry-new.png" alt="" decoding="async" loading="lazy" fetchpriority="low"/>
               <figcaption>Дмитрий</figcaption>
             </figure>
             <figure class="team-card" aria-hidden="true">
-              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-radmila-new.png" alt="" decoding="async" loading="lazy" fetchpriority="low" />
+              <img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/team-radmila-new.png" alt="" decoding="async" loading="lazy" fetchpriority="low"/>
               <figcaption>Радмила</figcaption>
             </figure>
           </div>
         </div>
       </section>
 
-      <section class="section reveal" id="pricing">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker">Тарифы</span>
-            <h2 class="section-title">Выберите тариф под свой запрос</h2>
-          </div>
-          <p class="section-text">
-            Продавать больше - это все, что нужно, чтобы направлять посетителей через правильные шаги
-          </p>
-        </div>
-
-        <div class="pricing-grid">
-          <article class="price-card">
-            <h3>Базовый</h3>
-            <div class="price-value">10 900₽</div>
-            <ul class="price-list">
-              <li class="included">Доступ к онлайн - урокам на 1 месяц</li>
-              <li class="included">Проверка домашних заданий</li>
-              <li class="included">Электронный сертификат</li>
-              <li class="included">Доступ к хранилищу материалов</li>
-              <li class="excluded">Личный куратор на период обучения</li>
-              <li class="excluded">Доступ к очным и индивидуальным онлайн - консультациям с экспертами</li>
-              <li class="excluded">Доступ в закрытое комьюнити учеников Нейрошколы</li>
-            </ul>
-            <div class="price-actions">
-              <a class="btn btn-primary" href="#cta">Выбрать</a>
-            </div>
-          </article>
-
-          <article class="price-card">
-            <h3>Продвинутый</h3>
-            <div class="price-value">19 900₽</div>
-            <ul class="price-list">
-              <li class="included">Доступ к онлайн - урокам на 2 месяца</li>
-              <li class="included">Проверка домашних заданий</li>
-              <li class="included">Электронный сертификат</li>
-              <li class="included">Доступ к хранилищу материалов</li>
-              <li class="included">Личный куратор на период обучения</li>
-              <li class="excluded">Доступ к очным и индивидуальным онлайн - консультациям с экспертами</li>
-              <li class="excluded">Доступ в закрытое комьюнити учеников Нейрошколы</li>
-            </ul>
-            <div class="price-actions">
-              <a class="btn btn-primary" href="#cta">Выбрать</a>
-            </div>
-          </article>
-
-          <article class="price-card">
-            <h3>Максимальный</h3>
-            <div class="price-value">29 900₽</div>
-            <ul class="price-list">
-              <li class="included">Доступ к онлайн - урокам на 3 месяца</li>
-              <li class="included">Проверка домашних заданий</li>
-              <li class="included">Печатный сертификат</li>
-              <li class="included">Доступ к хранилищу материалов</li>
-              <li class="included">Личный куратор на период обучения</li>
-              <li class="included">Доступ к очным и индивидуальным онлайн - консультациям с экспертами</li>
-              <li class="included">Доступ в закрытое комьюнити учеников Нейрошколы</li>
-            </ul>
-            <div class="price-actions">
-              <a class="btn btn-primary" href="#cta">Выбрать</a>
-            </div>
-          </article>
-        </div>
-      </section>
 
       <section class="section reveal" id="reviews">
         <div class="section-head">
@@ -4049,16 +3863,16 @@
       <section class="section reveal" id="proofs">
         <div class="proofs-grid">
           <div class="proofs-col">
-            <figure class="proof-card"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/fact1.jpg" alt="Скриншот живого отзыва 1" loading="lazy" decoding="async" fetchpriority="low" /></figure>
-            <figure class="proof-card"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/fact2.jpg" alt="Скриншот живого отзыва 2" loading="lazy" decoding="async" fetchpriority="low" /></figure>
-            <figure class="proof-card"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/fact4.jpg" alt="Скриншот живого отзыва 4" loading="lazy" decoding="async" fetchpriority="low" /></figure>
-            <figure class="proof-card"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/fact6.jpg" alt="Скриншот живого отзыва 6" loading="lazy" decoding="async" fetchpriority="low" /></figure>
+            <figure class="proof-card"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/fact1.jpg" alt="Скриншот живого отзыва 1" loading="lazy" decoding="async" fetchpriority="low"/></figure>
+            <figure class="proof-card"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/fact2.jpg" alt="Скриншот живого отзыва 2" loading="lazy" decoding="async" fetchpriority="low"/></figure>
+            <figure class="proof-card"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/fact4.jpg" alt="Скриншот живого отзыва 4" loading="lazy" decoding="async" fetchpriority="low"/></figure>
+            <figure class="proof-card"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/fact6.jpg" alt="Скриншот живого отзыва 6" loading="lazy" decoding="async" fetchpriority="low"/></figure>
           </div>
           <div class="proofs-col">
-            <figure class="proof-card"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/fact3.jpg" alt="Скриншот живого отзыва 3" loading="lazy" decoding="async" fetchpriority="low" /></figure>
+            <figure class="proof-card"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/fact3.jpg" alt="Скриншот живого отзыва 3" loading="lazy" decoding="async" fetchpriority="low"/></figure>
           </div>
           <div class="proofs-col">
-            <figure class="proof-card"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/fact5.jpg" alt="Скриншот живого отзыва 5" loading="lazy" decoding="async" fetchpriority="low" /></figure>
+            <figure class="proof-card"><img src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/fact5.jpg" alt="Скриншот живого отзыва 5" loading="lazy" decoding="async" fetchpriority="low"/></figure>
           </div>
         </div>
       </section>
@@ -4078,16 +3892,7 @@
           <article class="faq-item open">
             <button class="faq-question" type="button">
               <span>Нужен ли опыт программирования?</span>
-              <span class="faq-toggle" aria-hidden="true"
-                ><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"
-                  ><path
-                    d="M6 9l6 6 6-6"
-                    stroke="currentColor"
-                    stroke-width="2.25"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                /></svg
-              ></span>
+              <span class="faq-toggle" aria-hidden="true"><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             </button>
             <div class="faq-answer-wrap">
               <div class="faq-answer-inner">
@@ -4099,16 +3904,7 @@
           <article class="faq-item">
             <button class="faq-question" type="button">
               <span>Какой формат обучения?</span>
-              <span class="faq-toggle" aria-hidden="true"
-                ><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"
-                  ><path
-                    d="M6 9l6 6 6-6"
-                    stroke="currentColor"
-                    stroke-width="2.25"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                /></svg
-              ></span>
+              <span class="faq-toggle" aria-hidden="true"><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             </button>
             <div class="faq-answer-wrap">
               <div class="faq-answer-inner">
@@ -4120,16 +3916,7 @@
           <article class="faq-item">
             <button class="faq-question" type="button">
               <span>Есть ли рассрочка?</span>
-              <span class="faq-toggle" aria-hidden="true"
-                ><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"
-                  ><path
-                    d="M6 9l6 6 6-6"
-                    stroke="currentColor"
-                    stroke-width="2.25"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                /></svg
-              ></span>
+              <span class="faq-toggle" aria-hidden="true"><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             </button>
             <div class="faq-answer-wrap">
               <div class="faq-answer-inner">
@@ -4141,16 +3928,7 @@
           <article class="faq-item">
             <button class="faq-question" type="button">
               <span>Можно ли вернуть деньги?</span>
-              <span class="faq-toggle" aria-hidden="true"
-                ><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"
-                  ><path
-                    d="M6 9l6 6 6-6"
-                    stroke="currentColor"
-                    stroke-width="2.25"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                /></svg
-              ></span>
+              <span class="faq-toggle" aria-hidden="true"><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             </button>
             <div class="faq-answer-wrap">
               <div class="faq-answer-inner">
@@ -4162,16 +3940,7 @@
           <article class="faq-item">
             <button class="faq-question" type="button">
               <span>Как получить сертификат?</span>
-              <span class="faq-toggle" aria-hidden="true"
-                ><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"
-                  ><path
-                    d="M6 9l6 6 6-6"
-                    stroke="currentColor"
-                    stroke-width="2.25"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                /></svg
-              ></span>
+              <span class="faq-toggle" aria-hidden="true"><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             </button>
             <div class="faq-answer-wrap">
               <div class="faq-answer-inner">
@@ -4183,16 +3952,7 @@
           <article class="faq-item">
             <button class="faq-question" type="button">
               <span>Сколько времени занимает обучение?</span>
-              <span class="faq-toggle" aria-hidden="true"
-                ><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"
-                  ><path
-                    d="M6 9l6 6 6-6"
-                    stroke="currentColor"
-                    stroke-width="2.25"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                /></svg
-              ></span>
+              <span class="faq-toggle" aria-hidden="true"><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             </button>
             <div class="faq-answer-wrap">
               <div class="faq-answer-inner">
@@ -4204,16 +3964,7 @@
           <article class="faq-item">
             <button class="faq-question" type="button">
               <span>Подписки на нейросети платные?</span>
-              <span class="faq-toggle" aria-hidden="true"
-                ><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"
-                  ><path
-                    d="M6 9l6 6 6-6"
-                    stroke="currentColor"
-                    stroke-width="2.25"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                /></svg
-              ></span>
+              <span class="faq-toggle" aria-hidden="true"><svg class="faq-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             </button>
             <div class="faq-answer-wrap">
               <div class="faq-answer-inner">
@@ -4239,12 +3990,13 @@
               <!-- Craftum: скрипт приёма заявок (WebJack) вставляется в «Настройки сайта» → «HTML» → «Пользовательский HTML».
                    В кабинете webjack.ru: Обработка → источник «форма» → тестовая заявка → «Получить» поля → действие «Отправка email».
                    Либо соберите страницу в редакторе Craftum и используйте блок «Форма»: вкладка «Форма» → отправка на e-mail или Telegram. -->
+              <div class="cta-form-panel" id="leadFormPanel">
               <form class="cta-form" id="leadForm" method="post" action="">
                 <input class="cta-input" type="text" id="name" name="name" autocomplete="name" placeholder="Ваше имя" required />
                 <input class="cta-input" type="text" id="contact" name="contact" autocomplete="tel" placeholder="Телефон / Telegram" required />
                 <input class="cta-input" type="email" id="email" name="email" autocomplete="email" placeholder="E-mail" required />
                 <div class="custom-select" id="planDropdown">
-                  <input type="hidden" id="planSelect" name="plan" value="" />
+                  <input type="hidden" id="planSelect" name="plan" value=""/>
                   <button class="cta-input custom-select-trigger" type="button" id="planTrigger" aria-haspopup="listbox" aria-expanded="false">
                     <span class="custom-select-value is-placeholder" id="planValue">Выберите тариф</span>
                     <span class="custom-select-arrow">⌄</span>
@@ -4258,6 +4010,19 @@
                 <textarea class="cta-input cta-textarea" id="task" name="task" placeholder="Какая задача стоит перед вами?"></textarea>
                 <button class="btn btn-primary" type="submit" id="submitBtn">Отправить заявку</button>
               </form>
+              </div>
+              <div class="cta-form-success" id="leadFormSuccess" hidden>
+                <div class="cta-form-success-inner" id="leadFormSuccessInner" tabindex="-1" role="status" aria-live="polite">
+                  <div class="cta-form-success-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <p class="cta-form-success-title">Заявка отправлена</p>
+                  <p class="cta-form-success-text">Спасибо! Мы свяжемся с вами в ближайшее время.</p>
+                  <button type="button" class="btn btn-primary cta-form-success-btn" id="leadFormReset">Отправить ещё заявку</button>
+                </div>
+              </div>
             </article>
           </div>
         </div>
@@ -4268,7 +4033,7 @@
       <div class="footer-wrap">
         <div class="footer-brand">
           <a class="brand" href="#hero">
-            <img class="brand-logo" src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/group-6.png" alt="Нейросфера" fetchpriority="low" decoding="async" />
+            <img class="brand-logo" src="https://raw.githubusercontent.com/pavelantsibor/test_neuroshkola/main/assets/group-6.png" alt="Нейросфера" fetchpriority="low" decoding="async"/>
           </a>
           <p class="footer-copy">Онлайн-школа по ИИ-инструментам для специалистов, команд и предпринимателей.</p>
         </div>
@@ -4289,7 +4054,6 @@
               <a href="#widgets">Калькулятор</a>
               <a href="#" id="footerOpenQuiz" aria-haspopup="dialog" aria-controls="quizModal">Тест</a>
               <a href="#team">Команда</a>
-              <a href="#pricing">Тарифы</a>
               <a href="#reviews">Отзывы</a>
             </div>
           </div>
@@ -4308,9 +4072,9 @@
           <div class="footer-legal-grid">
             <p class="footer-requisites">
               <strong>Электронный адрес:</strong><br>
-              neirosfera2026@gmail.com<br>
+              <a href="mailto:smmsfera37@yandex.ru">smmsfera37@yandex.ru</a><br>
               <strong>Телефон:</strong><br>
-              +7 (910) 998 0000
+              <a href="tel:+79612447997">+7 (961) 244-79-97</a>
             </p>
             <p class="footer-requisites">
               ИП Соркина Р.В.<br>
@@ -4321,8 +4085,8 @@
             </p>
           </div>
           <div class="footer-legal-links">
-            <button type="button" class="footer-legal-link" id="footerLegalOferta" aria-haspopup="dialog" aria-controls="legalModal">Договор-оферта</button>
-            <button type="button" class="footer-legal-link" id="footerLegalPrivacy" aria-haspopup="dialog" aria-controls="legalModal">Соглашение об обработке персональных данных</button>
+            <a class="footer-legal-link" href="https://neirosfera.getcourse.ru/legal" target="_blank" rel="noopener noreferrer">Договор-оферта</a>
+            <a class="footer-legal-link" href="https://neirosfera.getcourse.ru/Privacypolicy" target="_blank" rel="noopener noreferrer">Соглашение об обработке персональных данных</a>
           </div>
         </div>
 
@@ -4374,92 +4138,6 @@
             <div class="ns-quiz__result qm-hidden" id="mQuizResult"></div>
           </div>
         </section>
-      </div>
-    </div>
-  </div>
-
-  <div class="legal-modal" id="legalModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
-    <div class="legal-modal__backdrop" id="legalModalBackdrop" tabindex="-1"></div>
-    <div class="legal-modal__panel">
-      <div class="legal-modal__top">
-        <h2 class="legal-modal__title" id="legalModalTitle">Документ</h2>
-        <button class="legal-modal__close" type="button" id="legalModalClose" aria-label="Закрыть документ">×</button>
-      </div>
-      <div class="legal-modal__body" id="legalModalBody">
-        <article class="legal-doc" id="legalDocOferta" hidden>
-          <p class="legal-doc__meta">на оказание платных образовательных услуг (редакция от 26.03.2026)</p>
-          <p>ИП Соркина Радмила Вячеславовна, ОГРНИП 310370204700173, ИНН 450101448176, действующая на основании Лицензии № Л035-01225-37/02887562 от 08.08.2025, предлагает заключить договор возмездного оказания платных образовательных услуг в дистанционном формате по программам онлайн-школы «Нейросфера».</p>
-          <h2>1. Термины</h2>
-          <p><strong>Исполнитель</strong> — ИП Соркина Р.В., предоставляющая образовательные услуги.<br>
-          <strong>Заказчик</strong> — физическое или юридическое лицо, оплатившее обучение.<br>
-          <strong>Программа</strong> — онлайн-обучение по нейросетям, автоматизации и применению ИИ в работе и бизнесе.<br>
-          <strong>Сайт</strong> — лендинг и связанные страницы школы «Нейросфера».</p>
-          <h2>2. Предмет договора</h2>
-          <p>Исполнитель обязуется предоставить Заказчику доступ к выбранной образовательной программе, учебным материалам, урокам и обратной связи в рамках оплаченного тарифа, а Заказчик обязуется оплатить такие услуги.</p>
-          <h2>3. Порядок акцепта</h2>
-          <ul>
-            <li>Акцептом оферты является заполнение формы заявки и/или оплата выбранного тарифа.</li>
-            <li>С момента оплаты договор считается заключенным.</li>
-            <li>Заказчик подтверждает достоверность переданных данных и согласие с условиями оферты.</li>
-          </ul>
-          <h2>4. Формат и сроки оказания услуг</h2>
-          <ul>
-            <li>Обучение проводится с применением дистанционных образовательных технологий.</li>
-            <li>Состав программы, продолжительность и наполнение зависят от выбранного тарифа.</li>
-            <li>Доступ к материалам предоставляется в сроки, указанные на сайте и/или в личных уведомлениях.</li>
-          </ul>
-          <h2>5. Стоимость и оплата</h2>
-          <ul>
-            <li>Стоимость обучения указывается на сайте в разделе тарифов.</li>
-            <li>Оплата производится безналичным способом через подключенные платежные решения.</li>
-            <li>Исполнитель вправе изменять стоимость для новых заказов, уже оплаченные заказы не пересчитываются.</li>
-          </ul>
-          <h2>6. Возврат денежных средств</h2>
-          <p>Возврат рассматривается по письменному обращению Заказчика с учетом фактически оказанных услуг и понесенных расходов Исполнителя (включая комиссии платежных систем), в сроки и порядке, предусмотренные законодательством РФ.</p>
-          <h2>7. Интеллектуальная собственность</h2>
-          <p>Все материалы программы являются объектами авторского права. Передача, копирование, распространение или перепродажа материалов без письменного согласия Исполнителя запрещены.</p>
-          <h2>8. Реквизиты Исполнителя</h2>
-          <p>
-            ИП Соркина Радмила Вячеславовна<br>
-            ИНН: 450101448176<br>
-            ОГРНИП: 310370204700173<br>
-            Лицензия: № Л035-01225-37/02887562 от 08.08.2025<br>
-            E-mail: neirosfera2026@gmail.com<br>
-            Телефон: +7 (910) 998 0000
-          </p>
-        </article>
-        <article class="legal-doc" id="legalDocPrivacy" hidden>
-          <p class="legal-doc__meta">Политика обработки персональных данных (редакция от 26.03.2026)</p>
-          <p>Настоящая Политика применяется ИП Соркиной Радмилой Вячеславовной (ОГРНИП 310370204700173, ИНН 450101448176) при обработке персональных данных пользователей сайта и клиентов онлайн-школы «Нейросфера» в соответствии с требованиями ФЗ-152.</p>
-          <h2>1. Какие данные обрабатываются</h2>
-          <ul>
-            <li>ФИО (если указано в форме);</li>
-            <li>номер телефона;</li>
-            <li>адрес электронной почты;</li>
-            <li>иные сведения, которые пользователь добровольно указывает в форме заявки.</li>
-          </ul>
-          <h2>2. Цели обработки данных</h2>
-          <ul>
-            <li>обработка заявки и обратная связь с пользователем;</li>
-            <li>заключение и исполнение договора на оказание образовательных услуг;</li>
-            <li>направление информации об обучении, расписании, доступах и организационных сообщениях;</li>
-            <li>выполнение требований законодательства РФ.</li>
-          </ul>
-          <h2>3. Правовые основания</h2>
-          <p>Основанием обработки является согласие субъекта персональных данных, а также необходимость исполнения договора, стороной которого является пользователь.</p>
-          <h2>4. Срок хранения и порядок удаления</h2>
-          <p>Данные хранятся не дольше, чем это требуется для достижения целей обработки или исполнения требований закона. По обращению субъекта данные могут быть уточнены, заблокированы или удалены в порядке, предусмотренном законодательством РФ.</p>
-          <h2>5. Передача третьим лицам</h2>
-          <p>Передача персональных данных третьим лицам допускается только в случаях, предусмотренных законом, либо для технического оказания услуг (например, CRM, платформа обучения, рассылки) при соблюдении требований конфиденциальности и безопасности.</p>
-          <h2>6. Контакты оператора</h2>
-          <p>
-            ИП Соркина Радмила Вячеславовна<br>
-            ИНН: 450101448176<br>
-            ОГРНИП: 310370204700173<br>
-            E-mail: neirosfera2026@gmail.com<br>
-            Телефон: +7 (910) 998 0000
-          </p>
-        </article>
       </div>
     </div>
   </div>
@@ -5087,64 +4765,6 @@
       });
     })();
 
-    (function setupLegalModal() {
-      const legalModal = document.getElementById("legalModal");
-      const legalBody = document.getElementById("legalModalBody");
-      const legalDocOferta = document.getElementById("legalDocOferta");
-      const legalDocPrivacy = document.getElementById("legalDocPrivacy");
-      const legalTitle = document.getElementById("legalModalTitle");
-      const closeBtn = document.getElementById("legalModalClose");
-      const backdrop = document.getElementById("legalModalBackdrop");
-      const btnOferta = document.getElementById("footerLegalOferta");
-      const btnPrivacy = document.getElementById("footerLegalPrivacy");
-      let prevFocus = null;
-
-      const titles = {
-        oferta: "Публичная оферта",
-        privacy: "Соглашение об обработке персональных данных",
-      };
-
-      function closeLegalModal() {
-        if (!legalModal || !legalModal.classList.contains("is-open")) return;
-        legalModal.classList.remove("is-open");
-        legalModal.setAttribute("aria-hidden", "true");
-        const quizModalEl = document.getElementById("quizModal");
-        document.body.style.overflow = quizModalEl?.classList.contains("is-open") ? "hidden" : "";
-        window.setTimeout(() => {
-          if (!legalModal.classList.contains("is-open")) legalModal.setAttribute("hidden", "");
-        }, 580);
-        if (typeof prevFocus?.focus === "function") prevFocus.focus();
-        prevFocus = null;
-      }
-
-      function openLegalModal(slug) {
-        if (!legalModal || !legalTitle || !legalDocOferta || !legalDocPrivacy) return;
-        prevFocus = document.activeElement;
-        legalTitle.textContent = titles[slug];
-        legalDocOferta.hidden = slug !== "oferta";
-        legalDocPrivacy.hidden = slug !== "privacy";
-        if (legalBody) legalBody.scrollTop = 0;
-        legalModal.removeAttribute("hidden");
-        legalModal.setAttribute("aria-hidden", "false");
-        requestAnimationFrame(() => {
-          legalModal.classList.add("is-open");
-        });
-        document.body.style.overflow = "hidden";
-        closeBtn?.focus();
-      }
-
-      btnOferta?.addEventListener("click", () => openLegalModal("oferta"));
-      btnPrivacy?.addEventListener("click", () => openLegalModal("privacy"));
-      closeBtn?.addEventListener("click", closeLegalModal);
-      backdrop?.addEventListener("click", closeLegalModal);
-      document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape" && legalModal?.classList.contains("is-open")) {
-          e.preventDefault();
-          closeLegalModal();
-        }
-      });
-    })();
-
     (function () {
     const quizData = [
       {
@@ -5758,44 +5378,120 @@
       stickyCta.style.display = "none";
     });
 
-    document.getElementById("leadForm")?.addEventListener(
-      "submit",
-      (event) => {
-        const input = document.getElementById("email");
-        const name = document.getElementById("name");
-        const contact = document.getElementById("contact");
-        if (!name.value.trim()) {
-          event.preventDefault();
-          event.stopPropagation();
-          name.focus();
-          return;
-        }
-        if (!contact.value.trim()) {
-          event.preventDefault();
-          event.stopPropagation();
-          contact.focus();
-          return;
-        }
-        if (!input.value.trim()) {
-          event.preventDefault();
-          event.stopPropagation();
-          input.focus();
-          return;
-        }
-      },
-      true
-    );
+    function resetLeadPlanUi() {
+      const planValue = document.getElementById("planValue");
+      const planSelect = document.getElementById("planSelect");
+      const planMenu = document.getElementById("planMenu");
+      if (planSelect) planSelect.value = "";
+      if (planValue) {
+        planValue.textContent = "Выберите тариф";
+        planValue.classList.add("is-placeholder");
+      }
+      planMenu?.querySelectorAll(".custom-select-option").forEach((opt) => opt.classList.remove("active"));
+    }
+
+    function showLeadFormSuccess() {
+      const panel = document.getElementById("leadFormPanel");
+      const success = document.getElementById("leadFormSuccess");
+      const form = document.getElementById("leadForm");
+      const inner = document.getElementById("leadFormSuccessInner");
+      if (!panel || !success || !form) return;
+      form.reset();
+      resetLeadPlanUi();
+      panel.hidden = true;
+      success.hidden = false;
+      inner?.focus({ preventScroll: false });
+    }
+
+    function showLeadFormPanelAgain() {
+      const panel = document.getElementById("leadFormPanel");
+      const success = document.getElementById("leadFormSuccess");
+      if (!panel || !success) return;
+      success.hidden = true;
+      panel.hidden = false;
+      document.getElementById("name")?.focus();
+    }
+
+    document.getElementById("leadFormReset")?.addEventListener("click", showLeadFormPanelAgain);
   </script>
-  <script src="https://s.webjack.ru/form.js"></script>
   <script>
-    webjack_form({ webhook: '7d67b88bdd9d4c54ac679717bebf52a5' });
-    window.addEventListener(
-      'submit',
-      function (e) {
-        e.preventDefault();
-      },
-      { capture: true }
-    );
+    /* WebJack: отправка вручную (как s.webjack.ru/form.js), без webjack_form — иначе возможен конфликт
+       слушателей submit и пустые поля в обработке / Telegram. */
+    (function () {
+      var WEBHOOK_ID = "7d67b88bdd9d4c54ac679717bebf52a5";
+
+      function syncWjParams() {
+        var params = JSON.parse(localStorage.getItem("__wj_params") || "{}");
+        var urlParams = new URLSearchParams(window.location.search.substring(1));
+        urlParams.forEach(function (value, key) {
+          params[key] = value;
+        });
+        localStorage.setItem("__wj_params", JSON.stringify(params));
+        return params;
+      }
+
+      function sendLeadFormToWebjack(form) {
+        var url = "https://wh.webjack.ru/form/" + WEBHOOK_ID + "/";
+        var params = syncWjParams();
+        var meta = {
+          href: window.location.href,
+          params: params,
+          cookie: document.cookie,
+          title: document.title || "",
+        };
+        var raw = new FormData(form);
+        var filtered = new FormData();
+        var fileFields = [];
+        raw.forEach(function (value, key) {
+          if (value instanceof File && fileFields.indexOf(key) < 0) return;
+          filtered.append(key, value);
+        });
+        filtered.append("__wj_meta", JSON.stringify(meta));
+        var xhr = new XMLHttpRequest();
+        xhr.open("POST", url, false);
+        xhr.send(filtered);
+      }
+
+      window.addEventListener(
+        "submit",
+        function (event) {
+          var form = event.target;
+          if (!form || form.id !== "leadForm") return;
+
+          event.preventDefault();
+          event.stopImmediatePropagation();
+
+          var input = document.getElementById("email");
+          var name = document.getElementById("name");
+          var contact = document.getElementById("contact");
+          var planSelect = document.getElementById("planSelect");
+          var planTrigger = document.getElementById("planTrigger");
+
+          if (!name?.value.trim()) {
+            name?.focus();
+            return;
+          }
+          if (!contact?.value.trim()) {
+            contact?.focus();
+            return;
+          }
+          if (!input?.value.trim()) {
+            input?.focus();
+            return;
+          }
+          if (!planSelect?.value?.trim()) {
+            planTrigger?.focus();
+            return;
+          }
+
+          sendLeadFormToWebjack(form);
+          queueMicrotask(function () {
+            showLeadFormSuccess();
+          });
+        },
+        true
+      );
+    })();
   </script>
 </body>
 </html>
